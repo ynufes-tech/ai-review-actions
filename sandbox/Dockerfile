@@ -1,4 +1,4 @@
-FROM node:22-bookworm@sha256:8a34c4ab3ea2c5cd194f07e317b2a8f09461d3c8b05c4e34c8ccd56d56024c4d
+FROM node:26-bookworm@sha256:46b1474ea201f33d5e7e48161021d9951de265d886ec0e638ebfb430ac3e84be
 
 ARG TARGETARCH
 RUN apt-get update && apt-get install -y --no-install-recommends iptables \

@@ -6,14 +6,14 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 dependencies = [
-  "httpx2==2.12.0",
-  "pydantic-ai-slim[google,mcp]==2.53.0",
+  "httpx2==2.18.2",
+  "pydantic-ai-slim[google,mcp]==2.84.0",
 ]
 
 [dependency-groups]
 dev = [
-  "ruff==0.16.7",
-  "ty==0.0.80",
+  "ruff==0.17.8",
+  "ty==1.5.0",
 ]
 
 [tool.ruff]
